@@ -12,6 +12,7 @@ Markdown 用于直接阅读；snapshot.json 保留网页构建所需的结构；
 - [非隔离型DC-DC变换器](non-isolated-dc-dc.md)
 - [B站——木秀于林UP主学习](single-inductor-model.md)
 - [双电感统一模型｜基本理论](dual-inductor-model.md)
+- [三相坐标变换｜Clarke、Park 与 Simulink](power-electronics-f160fc2e2a3c.md)
 
 ## 图论
 

@@ -1,6 +1,6 @@
 # B站——木秀于林UP主学习
 
-> 专栏：电力电子 · Notion 最后编辑：2026-11-17T13:58:00.000Z
+> 专栏：电力电子 · Notion 最后编辑：2026-11-18T03:35:00.000Z
 >
 > 来源：https://www.notion.so/41a9d738588380b99045c4a4ace82f93
 
@@ -107,7 +107,15 @@ V_{fc}=V_A-V_D\\
 d(V_A-V_B)=(1-d)(V_C-V_D)
 $$
 
-
+<table>
+<tr><th>$A$</th><th>$B(d)$</th><th>$C(1-d)$</th><th>$D$</th><th>类型</th></tr>
+<tr><td>$0$</td><td>$V_{\mathrm{in}}$</td><td>$0$</td><td>$V_{\mathrm{out}}$</td><td>ZETA</td></tr>
+<tr><td>$0$</td><td>$V_{\mathrm{out}}$</td><td>$0$</td><td>$V_{\mathrm{in}}$</td><td>SEPIC</td></tr>
+<tr><td>$V_{\mathrm{in}}$</td><td>$0$</td><td>$V_{\mathrm{in}}$</td><td>$V_{\mathrm{out}}$</td><td>Semi-Z INV</td></tr>
+<tr><td>$V_{\mathrm{in}}$</td><td>$V_{\mathrm{out}}$</td><td>$V_{\mathrm{in}}$</td><td>$0$</td><td>Semi-Q INV</td></tr>
+<tr><td>$V_{\mathrm{out}}$</td><td>$V_{\mathrm{in}}$</td><td>$V_{\mathrm{out}}$</td><td>$0$</td><td>New#1</td></tr>
+<tr><td>$V_{\mathrm{out}}$</td><td>$0$</td><td>$V_{\mathrm{out}}$</td><td>$V_{\mathrm{in}}$</td><td>New#2</td></tr>
+</table>
 
 ### ZETA拓扑
 
@@ -118,7 +126,6 @@ $$
 $$
 D(0-V_{IN})=(1-D)(0-V_{OUT})\\
 V_{OUT}=\frac{D}{1-D}V_{IN}
-
 $$
 
 属于buck-boost类电路拓扑。

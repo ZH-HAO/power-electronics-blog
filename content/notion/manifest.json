@@ -48,7 +48,7 @@
       "category": "电力电子",
       "parentId": "41a9d738588380819679f8ccc7f17270",
       "treeSlug": "power-electronics",
-      "updatedAt": "2026-11-17T13:58:00.000Z",
+      "updatedAt": "2026-11-18T03:35:00.000Z",
       "file": "single-inductor-model.md"
     },
     {
@@ -60,6 +60,16 @@
       "treeSlug": "power-electronics",
       "updatedAt": "2026-11-17T12:47:00.000Z",
       "file": "dual-inductor-model.md"
+    },
+    {
+      "id": "4209d738588381d8ba10f160fc2e2a3c",
+      "slug": "power-electronics-f160fc2e2a3c",
+      "title": "三相坐标变换｜Clarke、Park 与 Simulink",
+      "category": "电力电子",
+      "parentId": "4049d7385883808f9ac8e3c754bc8f5f",
+      "treeSlug": "power-electronics",
+      "updatedAt": "2026-11-22T13:01:00.000Z",
+      "file": "power-electronics-f160fc2e2a3c.md"
     },
     {
       "id": "4059d7385883802996b3d0ffef89c0ad",
@@ -596,6 +606,11 @@
     "graph-homework-4-4159d738588381b0b025c6d8ab0a252e.jpg",
     "graph-symbols-55dcd3a8657b46b9aa0edfd301bd6d1d.svg",
     "graph-theory-4059d738588380c79d28f5760e84b151.pdf",
+    "power-electronics-f160fc2e2a3c-4209d7385883810f9d95d01c60885e93.png",
+    "power-electronics-f160fc2e2a3c-4209d73858838131a6eecf52f0390246.png",
+    "power-electronics-f160fc2e2a3c-4209d7385883816d8298e023d4e002a6.png",
+    "power-electronics-f160fc2e2a3c-4209d7385883817894dbe5599a4ae3c7.png",
+    "power-electronics-f160fc2e2a3c-4209d738588381eb9e73cfc7f981400a.png",
     "single-inductor-model-41a9d73858838041b027ef7350d8e523.png",
     "single-inductor-model-41a9d73858838083a19ded1d5116480b.png",
     "single-inductor-model-41a9d7385883808c8549eb9716f9f8c1.png",
